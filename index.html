@@ -139,6 +139,8 @@
   label .req { color: #a41220; }
   label .opt { font-weight: 400; color: #8a7a66; font-size: 13px; }
   .hint { font-size: 13px; color: #8a7a66; font-weight: 400; margin-top: 2px; }
+  .check-libro input[type="checkbox"] { width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; accent-color: #a41220; }
+  .check-libro .hint { display: block; margin-left: 30px; }
   input[type="text"], input[type="tel"], input[type="email"], textarea {
     width: 100%;
     font-family: inherit;
@@ -289,6 +291,12 @@
       <label for="correo">Tu correo <span class="opt">(opcional)</span></label>
       <input type="email" id="correo" name="correo" placeholder="tu@correo.com" autocomplete="email">
 
+      <label class="check-libro">
+        <input type="checkbox" id="libro" name="libro">
+        Quiero que las fotos de mis niños salgan en el libro mágico <span class="opt">(opcional)</span>
+        <span class="hint">Después de enviar tu pedido por WhatsApp, adjunta las fotos de tus niños ahí mismo. Si no marcas esta casilla, el libro lleva fotos genéricas.</span>
+      </label>
+
       <button type="submit">Pedir mi video por WhatsApp — $99 MXN</button>
 
       <p id="confirmacion">Tu pedido se abrió en WhatsApp. Cuando lo envíes, paga los $99 MXN en <a href="https://mpago.la/1koq1yq" target="_blank" rel="noopener">Mercado Pago</a> y hacemos tu video.</p>
@@ -317,6 +325,7 @@
     var comprador = document.getElementById('comprador').value.trim();
     var whatsapp = document.getElementById('whatsapp').value.trim();
     var correo = document.getElementById('correo').value.trim();
+    var libro = document.getElementById('libro').checked;
 
     var lines = [
       'Hola, quiero pedir un video personalizado de Santa ($99 MXN).',
@@ -325,6 +334,7 @@
       'Qué hizo bien este año: ' + (logros || 'No especificado'),
       'Regalo que pidió: ' + regalos,
       'Mensaje personal de Santa: ' + (mensaje || 'Sin mensaje personal'),
+      'Libro con fotos: ' + (libro ? 'Sí, te mando las fotos por WhatsApp' : 'No'),
       '',
       'Mi nombre: ' + comprador,
       'Mi WhatsApp: ' + whatsapp,
