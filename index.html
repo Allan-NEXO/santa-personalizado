@@ -207,6 +207,23 @@
   }
   footer p { margin-bottom: 8px; }
 </style>
+<!-- Meta Pixel Code — Píxel de Allan Salgado (467981547705580) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '467981547705580');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -255,7 +272,7 @@
       <li><span class="num">3</span><strong>Paga $99 por Mercado Pago</strong> con el botón de abajo y hacemos tu video.</li>
     </ol>
     <p class="pay-note">El pago es de <strong>$99 MXN</strong> por Mercado Pago: tarjeta, transferencia o efectivo en OXXO. Tu video se hace cuando el pago queda confirmado.</p>
-    <a class="pay-btn" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener">Pagar $99 MXN por Mercado Pago</a>
+    <a class="pay-btn" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener" onclick="if(window.fbq){fbq('track','InitiateCheckout',{value:99,currency:'MXN'});}">Pagar $99 MXN por Mercado Pago</a>
   </section>
 
   <!-- Formulario -->
@@ -346,6 +363,7 @@
 
     window.open(url, '_blank');
     confirmacion.style.display = 'block';
+    if (window.fbq) { fbq('track', 'Lead', {value: 99, currency: 'MXN'}); }
     confirmacion.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 })();
