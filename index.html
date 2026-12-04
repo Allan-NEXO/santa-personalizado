@@ -169,6 +169,8 @@
     box-shadow: 0 4px 14px rgba(122,14,26,0.4);
   }
   button[type="submit"]:active { transform: scale(0.98); }
+  .hero-cta { display: block; width: 100%; max-width: 420px; margin: 18px auto 0; background: linear-gradient(160deg, #a41220, #7a0e1a); color: #fff; font-size: 19px; font-weight: 800; text-decoration: none; border-radius: 12px; padding: 16px 12px; box-shadow: 0 4px 14px rgba(122,14,26,0.4); }
+  .hero-pay { display: block; width: 100%; max-width: 420px; margin: 10px auto 0; background: #009ee3; color: #fff; font-size: 17px; font-weight: 800; text-decoration: none; border-radius: 12px; padding: 15px 12px; box-shadow: 0 4px 14px rgba(0,158,227,0.35); }
   .pay-btn {
     display: block;
     text-align: center;
@@ -235,8 +237,10 @@ src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
     <div class="price"><small>$</small>99 <small>MXN</small></div>
     <div class="launch">precio de lanzamiento — diciembre 2026</div>
   </div>
+  <a class="hero-cta" href="#pedido">Pedir mi video — $99 MXN</a>
+  <a class="hero-pay" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener" onclick="if(window.fbq){fbq('track','InitiateCheckout',{value:99,currency:'MXN'});}">Pagar $99 MXN por Mercado Pago</a>
   <p class="delivery"><strong>Recíbelo el mismo día.</strong><br>
-  Pedidos de 9:00 a 20:00 se entregan el mismo día; fuera de ese horario, a primera hora de la mañana siguiente.</p>
+  Pedidos de 9:00 a 20:00 se entregan el mismo día; fuera de ese horario, a primera hora de la mañana siguiente.<br>🎄 Faltan 3 semanas para Navidad — pide hoy y recíbelo hoy mismo.</p>
 </header>
 
 <div class="wrap">
@@ -315,6 +319,8 @@ src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
       </label>
 
       <button type="submit">Pedir mi video por WhatsApp — $99 MXN</button>
+
+      <a class="pay-btn" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener" onclick="if(window.fbq){fbq('track','InitiateCheckout',{value:99,currency:'MXN'});}">Pagar $99 MXN por Mercado Pago</a>
 
       <p id="confirmacion">Tu pedido se abrió en WhatsApp. Cuando lo envíes, paga los $99 MXN en <a href="https://mpago.la/1koq1yq" target="_blank" rel="noopener">Mercado Pago</a> y hacemos tu video.</p>
     </form>
