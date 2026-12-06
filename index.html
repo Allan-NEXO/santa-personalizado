@@ -54,10 +54,12 @@
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 24px;
-    -webkit-mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 62%, transparent 98%);
-    mask-image: radial-gradient(ellipse 88% 88% at 50% 50%, #000 62%, transparent 98%);
+    border: 3px solid #c9a227;
+    border-radius: 16px;
+    background: #0f3d2e;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.25);
   }
+  .sound-hint { font-size: 13px; color: #8a7a66; margin-top: 8px; text-align: center; }
   header .hook {
     font-size: 18px;
     color: #6b5a48;
@@ -95,6 +97,14 @@
     box-shadow: 0 6px 18px rgba(0,158,227,0.35);
   }
   .hero-pay:active { transform: scale(0.98); }
+  .hero-wa {
+    display: block; width: 100%; max-width: 420px; margin: 10px auto 0;
+    background: #25D366; color: #fff;
+    font-size: 17px; font-weight: 800; text-decoration: none;
+    border-radius: 999px; padding: 15px 12px;
+    box-shadow: 0 6px 18px rgba(37,211,102,0.35);
+  }
+  .hero-wa:active { transform: scale(0.98); }
   .delivery { margin-top: 18px; font-size: 15px; color: #6b5a48; }
   .delivery strong { color: #7a0e1a; }
 
@@ -168,6 +178,8 @@
   }
   .steps li strong { color: #7a0e1a; }
 
+  .wa-note { text-align: center; font-size: 15px; color: #6b5a48; margin-top: 12px; }
+  .wa-note a { color: #0f3d2e; font-weight: 800; }
   .pay-note {
     background: #fff8e1;
     border: 1px dashed #c9a227;
@@ -287,8 +299,9 @@ src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
   <div class="eyebrow">🎄 Navidad 2026 · Faltan 3 semanas</div>
   <h1>Un video de Santa <span class="gold">solo para ti</span></h1>
   <div class="hero-obj">
-    <video autoplay muted loop playsinline poster="caja-regalo-poster.webp" src="caja-regalo-loop.mp4"></video>
+    <video autoplay muted loop playsinline controls poster="poster.jpg" src="demo-santa-karen-mateo-v17.mp4"></video>
   </div>
+  <p class="sound-hint">&#128266; Toca el video para escucharlo con sonido</p>
   <p class="hook">Santa dice su nombre, que está en mi lista, algo bueno que hizo este año y el regalo que pidió.</p>
   <div class="price-box">
     <div class="price"><small>$</small>99 <small>MXN</small></div>
@@ -296,6 +309,7 @@ src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
   </div>
   <a class="hero-cta" href="#pedido">Pedir mi video — $99 MXN</a>
   <a class="hero-pay" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener" onclick="if(window.fbq){fbq('track','InitiateCheckout',{value:99,currency:'MXN'});}">Pagar $99 MXN por Mercado Pago</a>
+  <a class="hero-wa" href="https://wa.me/527297023102?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20video%20personalizado%20de%20Santa." target="_blank" rel="noopener">&#128172; &iquest;Dudas? Escr&iacute;beme por WhatsApp</a>
   <p class="delivery"><strong>Recíbelo el mismo día.</strong><br>
   Pedidos de 9:00 a 20:00 se entregan el mismo día; fuera de ese horario, a primera hora de la mañana siguiente.</p>
 </header>
@@ -334,6 +348,7 @@ src="https://www.facebook.com/tr?id=467981547705580&ev=PageView&noscript=1"
     </ol>
     <p class="pay-note">El pago es de <strong>$99 MXN</strong> por Mercado Pago: tarjeta, transferencia o efectivo en OXXO. Tu video se hace cuando el pago queda confirmado.</p>
     <a class="pay-btn" href="https://mpago.la/1koq1yq" target="_blank" rel="noopener" onclick="if(window.fbq){fbq('track','InitiateCheckout',{value:99,currency:'MXN'});}">Pagar $99 MXN por Mercado Pago</a>
+    <p class="wa-note">&iquest;Tienes dudas antes de pagar? <a href="https://wa.me/527297023102?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20video%20personalizado%20de%20Santa." target="_blank" rel="noopener">Escr&iacute;beme por WhatsApp</a> y te ayudo.</p>
   </section>
 
   <!-- Formulario -->
